@@ -27,7 +27,7 @@ kind: Service
 metadata:
   name: nginx
 spec:
-  # this service will go and find the pods with below selector labels
+  clusterIP: None
   selector:
     app: nginx
     purpose: deployment
