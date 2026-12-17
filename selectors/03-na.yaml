@@ -18,7 +18,4 @@ spec:
     image: nginx:1.26
     ports:
     - containerPort: 80
-  nodeSelector:
-    project: roboshop
-    #topology.kubernetes.io/zone: us-east-1c
 
