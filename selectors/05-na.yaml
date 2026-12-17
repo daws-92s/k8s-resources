@@ -23,7 +23,7 @@ spec:
           - key: gpu
             operator: In
             values:
-            - true
+            - "true"
       requiredDuringSchedulingIgnoredDuringExecution:
         nodeSelectorTerms:
         - matchExpressions:
